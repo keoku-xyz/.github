@@ -16,4 +16,4 @@ KEOKU is a GPU-rendered application framework focused on high-performance UI com
 
 ---
 
-*Part of the Vemox / p1mo brand family.*
+*Part of the Vemox brand family.*
